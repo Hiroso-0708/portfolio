@@ -1,0 +1,126 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Journal</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <!-- Google Fontsの読み込み -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<!-- 画面遷移アニメーション -->
+<div class="lgt-curtain" aria-hidden="true">
+    <div class="lgt-waiting">WAITING<span>...</span></div>
+</div>
+
+<!-- Lucie読み込み -->
+ <script src="https://unpkg.com/lucide@latest"></script>
+
+<!-- JavaScript -->
+<script src="transition.js" defer></script>
+<script src="theme.js" defer></script>
+
+<body>
+    <header>
+        <nav class="top_nav">
+            <div class="nav_page">
+                <a href="main.html" class="nav_item" data-transition>
+                    <span>Home</span>
+                </a>
+                <a href="hobby.html" class="nav_item" data-transition>
+                    <span>Hobbies</span>
+                </a>
+                <a href="works.html" class="nav_item" data-transition>
+                    <span>Works</span>
+                </a>
+            </div>
+            <button id="theme-toggle" type="button">
+                <i data-lucide="palette"></i>
+            </button>
+    </header>
+        </nav>
+    <!-- 制作物紹介 -->
+    <main id="photo_journal">
+        <section id="about">
+            <h1 class="main-title">MY PORTFOLIO</h1>
+            <h2><div class="typing">PHOTO JOURNAL</div></h2>
+            <p class="description">日々の外出の記録</p>
+        </section>
+
+        <section id="photo">
+            <div class="photo_grid">
+                <div class="photo-item portrait photo1">
+                    <img src="images/sado.jpg" alt="写真">
+                </div>
+                <div class="photo-item portrait photo2">
+                    <img src="images/azuma.JPG" alt="写真">
+                </div>
+                <div class="photo-item landscape photo3">
+                    <img src="images/sado2.jpg" alt="写真">
+                </div>
+                <div class="photo-item landscape photo4">
+                    <img src="images/kurosu.JPG" alt="写真">
+                </div>
+                <div class="photo-item landscape photo5">
+                    <img src="images/sado3.jpg" alt="写真">
+                </div>
+                <div class="photo-item portrait photo6">
+                    <img src="images/nasu.JPG" alt="写真">
+                </div>
+                <div class="photo-item landscape photo7">
+                    <img src="images/oarai.jpg" alt="写真">
+                </div>
+                <div class="photo-item portrait photo8">
+                    <img src="images/tera.jpg" alt="写真">
+                </div>
+                <div class="photo-item landscape photo9">
+                    <img src="images/sado4.jpg" alt="写真">
+                </div>
+                <div class="photo-item landscape photo10">
+                    <img src="images/oarai2.jpg" alt="写真">
+                </div>
+                <div class="photo-item portrait photo11">
+                    <img src="images/sakura.jpg" alt="写真">
+                </div>
+                <div class="photo-item landscape photo12">
+                    <img src="images/sado5.jpg" alt="写真">
+                </div>
+                <div class="photo-item landscape photo13">
+                    <img src="images/tera2.jpg" alt="写真">
+                </div>
+                <div class="photo-item portrait photo14">
+                    <img src="images/tokyo.jpg" alt="写真">
+                </div>
+                <div class="photo-item landscape photo15">
+                    <img src="images/sika.JPG" alt="写真">
+                </div>
+                <div class="photo-item portrait photo16">
+                    <img src="images/plant.JPG" alt="写真">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h1 class="contact">CONTACT</h1>
+        <h2>Get in touch.</h2>
+        <div class="footer-links">
+            <!-- Gmail -->
+            <a href="mailto:souta0708@gmail.com">
+                <i data-lucide="mail"></i>
+                <span class="links">souta0708@gmail.com</span>
+            </a>
+            <a href="https://github.com/Hiroso-0708"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/github" alt="Github">
+                <span class="links">Hiroso-0708</span>
+            </a>
+        </div>
+    </footer>
+    
+    <!-- Lucideアイコンをsvgにする -->
+    <script>lucide.createIcons();</script>
+
+</body>

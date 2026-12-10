@@ -1,11 +1,14 @@
 
+//htmlからlgt-curtainとlgt-waitingを取得
 const curtain = document.querySelector(".lgt-curtain");
 const waiting = document.querySelector(".lgt-waiting");
 
-const duration = 500;
-const hold = 300;
-const ease = "cubic-bezier(0.65, 0, 0.35, 1)";
+// アニメーションの設定
+const duration = 500; // アニメーションの時間（ミリ秒）
+const hold = 300; // 幕を表示したまま待つ時間 (ミリ秒)
+const ease = "cubic-bezier(0.65, 0, 0.35, 1)"; // アニメーションのイージング
 
+// data-transition属性を持つ全てを取得
 const links = document.querySelectorAll("[data-transition]");
 
 // アニメーションを控える設定か確認
