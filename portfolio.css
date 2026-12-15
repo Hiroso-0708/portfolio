@@ -461,7 +461,7 @@ html.transition-pending .lgt-curtain {
     margin-bottom: 20px;
 }
 
-.work-image img{
+#about-work.work-image img{
     width: 100%;
     height: auto;
     aspect-ratio: 16/9;
@@ -469,10 +469,12 @@ html.transition-pending .lgt-curtain {
     border-radius: 5%;
 }
 
-.work-image {
-    flex: 1;
-    padding: 20px;
-    box-sizing: border-box;
+.work-card .work-image {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 12px;
 }
 
 .work-info {
@@ -512,6 +514,13 @@ a.repository-link:hover {
 }
 .file-tree-children {
     padding-left: 30px;
+}
+
+.work-image img{
+    width: 100%;
+    height: 70%;
+    margin-bottom: 30px;
+
 }
 /* タブレット */
 @media (max-width: 768px) {

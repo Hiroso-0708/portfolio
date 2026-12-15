@@ -20,6 +20,7 @@ const reduceMotion = window.matchMedia(
 const entering = sessionStorage.getItem("pageTransition");
 
 if (entering === "true") {
+    //　保存した情報を削除
     sessionStorage.removeItem("pageTransition");
 
     curtain.style.visibility = "visible";
@@ -90,6 +91,7 @@ links.forEach(link => {
             }
         );
 
+        // 待機アニメーションを開始
         const waitingAnimation = waiting.animate(
             [
                 {
