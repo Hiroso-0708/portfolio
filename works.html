@@ -1,95 +1,98 @@
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Works</title>
-    <link rel="stylesheet" href="portfolio.css">
-    <!-- Google Fontsの読み込み -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Works</title>
+        <link rel="stylesheet" href="portfolio.css">
+        <!-- Google Fontsの読み込み -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- 画面遷移アニメーション -->
-<div class="lgt-curtain" aria-hidden="true">
-    <div class="lgt-waiting">WAITING<span>...</span></div>
-</div>
+        <!-- Lucide読み込み -->
+        <script src="https://unpkg.com/lucide@latest"></script>
 
-<!-- Lucie読み込み -->
- <script src="https://unpkg.com/lucide@latest"></script>
+        <!-- JavaScript -->
+        <script src="transition.js" defer></script>
+        <script src="theme.js" defer></script>
+    </head>
 
-<!-- JavaScript -->
-<script src="transition.js" defer></script>
-<script src="theme.js" defer></script>
+    <body>
+        <!-- 画面遷移アニメーション -->
+        <div class="lgt-curtain" aria-hidden="true">
+            <div class="lgt-waiting">WAITING<span>...</span></div>
+        </div>
 
-<body>
-    <header>
-        <nav class="top_nav">
-            <div class="nav_page">
-                <a href="main.html" class="nav_item" data-transition>
-                    <span>Home</span>
+        <header>
+            <nav class="top_nav">
+                <div class="nav_page">
+                    <a href="index.html" class="nav_item" data-transition>
+                        <span>Home</span>
+                    </a>
+                    <a href="hobby.html" class="nav_item" data-transition>
+                        <span>Hobbies</span>
+                    </a>
+                </div>
+                <button id="theme-toggle" type="button">
+                    <i data-lucide="palette"></i>
+                </button>
+            </nav>
+        </header>
+        <!-- 制作物紹介 -->
+        <main id="work">
+            <section id="about">
+                <h1 class="main-title">MY PORTFOLIO</h1>
+                <h2 class="typing">WORKS</h2>
+                <p class="description">ここは制作物紹介です。</p>
+                <article class="work-card">
+                    <img class="work-image" src="images/portfolio.png" alt="Portfolio Website">
+                    <div class="work-info">
+                        <p>01 / WEBSITE</p>
+                        <h2>PORTFOLIO</h2>
+                        <p>HTML/CSS/JavaScript</p>
+                        <p>自分を紹介するポートフォリオサイト。</p>
+                        <a href="about-site.html" class="nav_item no-padding" data-transition="">
+                            <span>VIEW PROJECT↗︎</span>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="work-card">
+                    <img class="work-image" src="images/work1.png" alt="Portfolio Website">
+                    <div class="work-info">
+                        <p>02 / APPLICATION</p>
+                        <h2>Word Addin</h2>
+                        <p>JavaScript/Json</p>
+                        <p>教員向けのWordプラグイン</p>
+                        <a href="about-work.html" class="nav_item no-padding" data-transition="">
+                            <span>VIEW PROJECT↗︎</span>
+                        </a>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <h1 class="contact">CONTACT</h1>
+            <h2>Get in touch.</h2>
+            <div class="footer-links">
+                <!-- Gmail -->
+                <a href="mailto:souta0708@gmail.com">
+                    <i data-lucide="mail"></i>
+                    <span class="links">souta0708@gmail.com</span>
                 </a>
-                <a href="hobby.html" class="nav_item" data-transition>
-                    <span>Hobbies</span>
+                <a href="https://github.com/Hiroso-0708"
+                target="_blank"
+                rel="noopener noreferrer">
+                    <img src="https://cdn.simpleicons.org/github" alt="Github">
+                    <span class="links">Hiroso-0708</span>
                 </a>
             </div>
-            <button id="theme-toggle" type="button">
-                <i data-lucide="palette"></i>
-            </button>
-    </header>
-        </nav>
-    <!-- 制作物紹介 -->
-    <main id="work">
-        <section id="about">
-            <h1 class="main-title">MY PORTFOLIO</h1>
-            <h2><div class="typing">WORKS</div></h2>
-            <p class="description">ここは制作物紹介です。</p>
-            <article class="work-card">
-                <img class= "work-image" src="images/portfolio.png" alt="Portfolio Website">
-                <div class="work-info">
-                    <p>01 / WEBSITE</p>
-                    <h2>PORTFOLIO</h2>
-                    <p>HTML/CSS/JavaScript</p>
-                    <p>自分を紹介するポートフォリオサイト。</p>
-                    <a href="about-site.html" class="nav_item no-padding" data-transition="">
-                        <span>VEW PROJECT↗︎</span>
-                    </a>
-                </div>
-            </article>
-            
-            <article class="work-card">
-                <img class="work-image" src="images/work1.png" alt="Portfolio Website">
-                <div class="work-info">
-                    <p>02 / APPLICATION</p>
-                    <h2>Word Addin</h2>
-                    <p>JavaScript/Json</p>
-                    <p>教員向けのWordプラグイン</p>
-                    <a href="about-work.html" class="nav_item no-padding" data-transition="">
-                        <span>VEW PROJECT↗︎</span>
-                    </a>
-                </div>
-            </article>
-        </section>
-    </main>
+        </footer>
+        
+        <!-- Lucideアイコンをsvgにする -->
+        <script>lucide.createIcons();</script>
 
-    <footer>
-        <h1 class="contact">CONTACT</h1>
-        <h2>Get in touch.</h2>
-        <div class="footer-links">
-            <!-- Gmail -->
-            <a href="mailto:souta0708@gmail.com">
-                <i data-lucide="mail"></i>
-                <span class="links">souta0708@gmail.com</span>
-            </a>
-            <a href="https://github.com/Hiroso-0708"
-               target="_blank"
-               rel="noopener noreferrer">
-                <img src="https://cdn.simpleicons.org/github" alt="Github">
-                <span class="links">Hiroso-0708</span>
-            </a>
-        </div>
-    </footer>
-    
-    <!-- Lucideアイコンをsvgにする -->
-    <script>lucide.createIcons();</script>
-
-</body>
+    </body>
+</html>

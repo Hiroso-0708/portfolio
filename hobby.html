@@ -1,155 +1,158 @@
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hobbies</title>
-    <link rel="stylesheet" href="portfolio.css">
-    <!-- Google Fontsの読み込み -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hobbies</title>
+        <link rel="stylesheet" href="portfolio.css">
+        <!-- Google Fontsの読み込み -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- 画面遷移アニメーション -->
-<div class="lgt-curtain" aria-hidden="true">
-    <div class="lgt-waiting">WAITING<span>...</span></div>
-</div>
+        <!-- Lucide読み込み -->
+        <script src="https://unpkg.com/lucide@latest"></script>
 
-<!-- Lucie読み込み -->
- <script src="https://unpkg.com/lucide@latest"></script>
+        <!-- JavaScript読み込み -->
+        <script src="transition.js" defer></script>
+        <script src="theme.js" defer></script>
+    </head>
 
-<!-- JavaScript読み込み -->
-<script src="transition.js" defer></script>
-<script src="theme.js" defer></script>
-
-<body>
-    <header>
-         <nav class="top_nav">
-            <div class="nav_page">
-                <a href="main.html" class="nav_item" data-transition>
-                    <span>Home</span>
-                </a>
-                <a href="works.html" class="nav_item" data-transition>
-                    <span>Works</span>
-                </a>
-            </div>
-            <button id="theme-toggle" type="button">
-                <i data-lucide="palette"></i>
-            </button>
-        </nav>
-    </header>
-    <main id="hobby">
-        <!-- 趣味紹介 -->
-        <section id="about">
-            <h1 class="main-title">MY PORTFOLIO</h1>
-            <h2><div class="typing">HOBBIES</div></h2>
-            <p class="description">
-                趣味は映画鑑賞、旅行、写真、音楽など、幅広く楽しんでいます。<br>
-                大学ではフライングディスクというフリスビーを使ったスポーツをする部活に所属しています。<br>
-                映画や音楽はジャンル問わず好きで、
-                <!-- 押すとリンク先に移動 -->
-                <a href="https://www.youtube.com/watch?v=pLuQ0MGLBXU" target="_blank" rel="noopener noreferrer" class="music">What If I Go?</a>
-                という曲を愛してます。
-            </p>
-            <p class="description">最近は登山にも興味があり、アウトドアも好きです。</p>
-        </section>
-        <!-- 写真 -->
-        <section id="photo">
-            <div class="photo_header">
-                <h2><div class="typing">PHOTO JOURNAL</div></h2>
-            </div>
-            <div class="photo_grid">
-                <div class="photo-item portrait photo1">
-                    <img src="images/sado.jpg" alt="写真">
-                </div>
-                <div class="photo-item portrait photo2">
-                    <img src="images/azuma.JPG" alt="写真">
-                </div>
-                <div class="photo-item landscape photo3">
-                    <img src="images/sado2.jpg" alt="写真">
-                </div>
-                <div class="photo-item landscape photo4">
-                    <img src="images/kurosu.JPG" alt="写真">
-                </div>
-                <div class="photo-item landscape photo5">
-                    <img src="images/sado3.jpg" alt="写真">
-                </div>
-                <div class="photo-item portrait photo6">
-                    <img src="images/nasu.JPG" alt="写真">
-                </div>
-                <div class="photo-item landscape photo7">
-                    <img src="images/oarai.jpg" alt="写真">
-                </div>
-            </div>
-        </section>
-
-        <a href="photo.html" class="nav_item no-padding" data-transition="">
-            <span>VIEW MORE↗︎</span>
-         </a>
-
-        <section id="club">
-            <h2><div class="typing">CLUB</div></h2>
-            <h3>大学での部活活動について</h3>
-            <p class="description">
-                フライングディスクは、アメリカ発祥のまだまだマイナーなスポーツ。<br>
-                ですが、スピード感のある攻防やダイナミックなプレーは、オリンピック競技になってもおかしくないほど見応えがあります。<br>
-            </p>
-            <div class="club-item">
-                <div class="club-image">
-                    <img src="images/shugo.jpg" alt="club-image">
-                </div>
-                <div class="club-text">
-                    <p>
-                        Team DualBoot<br>
-                        コンピュータ用語だが、正式な由来は不明。
-                    </p>
-                   </div>
-            </div>
-    
-            <div class="club-item reverse">
-                <div class="club-image">
-                    <img src="images/disk.jpg" alt="club-image">
-                </div>
-                <div class="club-text">
-                    <p>
-                        大会の様子<br>
-                        2027年は最後の年なので、全国大会出場を目標に日々練習しています。
-                    </p>
-                </div>
-            </div>
-
-            <div class="club-item">
-                <div class="club-image">
-                    <img src="images/yuki.jpg" alt="club-image">
-                </div>
-                <div class="club-text">
-                    <p>
-                        雪が足まで積もっても練習はします。<br>
-                        みんな雪にダイブして遊ぶ時期です。
-                    </p>
-                </div>
-            </div>
-        </section>
-    </main>
-    
-    <footer>
-        <h1 class="contact">CONTACT</h1>
-        <h2>Get in touch.</h2>
-        <div class="footer-links">
-            <!-- Gmail -->
-            <a href="mailto:souta0708@gmail.com">
-                <i data-lucide="mail"></i>
-                <span class="links">souta0708@gmail.com</span>
-            </a>
-            <a href="https://github.com/Hiroso-0708"
-               target="_blank"
-               rel="noopener noreferrer">
-                <img src="https://cdn.simpleicons.org/github" alt="Github">
-                <span class="links">Hiroso-0708</span>
-            </a>
+    <body>
+        <!-- 画面遷移アニメーション -->
+        <div class="lgt-curtain" aria-hidden="true">
+            <div class="lgt-waiting">WAITING<span>...</span></div>
         </div>
-    </footer>
-    
-    <!-- Lucideアイコンをsvgにする -->
-    <script>lucide.createIcons();</script>
 
-</body>
+        <header>
+            <nav class="top_nav">
+                <div class="nav_page">
+                    <a href="index.html" class="nav_item" data-transition>
+                        <span>Home</span>
+                    </a>
+                    <a href="works.html" class="nav_item" data-transition>
+                        <span>Works</span>
+                    </a>
+                </div>
+                <button id="theme-toggle" type="button">
+                    <i data-lucide="palette"></i>
+                </button>
+            </nav>
+        </header>
+        <main id="hobby">
+            <!-- 趣味紹介 -->
+            <section id="about">
+                <h1 class="main-title">MY PORTFOLIO</h1>
+                <h2><div class="typing">HOBBIES</div></h2>
+                <p class="description">
+                    趣味は映画鑑賞、旅行、写真、音楽など、幅広く楽しんでいます。<br>
+                    大学ではフライングディスクというフリスビーを使ったスポーツをする部活に所属しています。<br>
+                    映画や音楽はジャンル問わず好きで、
+                    <!-- 押すとリンク先に移動 -->
+                    <a href="https://www.youtube.com/watch?v=pLuQ0MGLBXU" target="_blank" rel="noopener noreferrer" class="music">What If I Go?</a>
+                    という曲を愛してます。
+                </p>
+                <p class="description">最近は登山にも興味があり、アウトドアも好きです。</p>
+            </section>
+            <!-- 写真 -->
+            <section id="photo">
+                <div class="photo_header">
+                    <h2><div class="typing">PHOTO JOURNAL</div></h2>
+                </div>
+                <div class="photo_grid">
+                    <div class="photo-item portrait photo1">
+                        <img src="images/sado.jpg" alt="写真">
+                    </div>
+                    <div class="photo-item portrait photo2">
+                        <img src="images/azuma.JPG" alt="写真">
+                    </div>
+                    <div class="photo-item landscape photo3">
+                        <img src="images/sado2.jpg" alt="写真">
+                    </div>
+                    <div class="photo-item landscape photo4">
+                        <img src="images/kurosu.JPG" alt="写真">
+                    </div>
+                    <div class="photo-item landscape photo5">
+                        <img src="images/sado3.jpg" alt="写真">
+                    </div>
+                    <div class="photo-item portrait photo6">
+                        <img src="images/nasu.JPG" alt="写真">
+                    </div>
+                    <div class="photo-item landscape photo7">
+                        <img src="images/oarai.jpg" alt="写真">
+                    </div>
+                </div>
+            </section>
+
+            <a href="photo.html" class="nav_item no-padding" data-transition="">
+                <span>VIEW MORE↗︎</span>
+            </a>
+
+            <section id="club">
+                <h2><div class="typing">CLUB</div></h2>
+                <h3>大学での部活活動について</h3>
+                <p class="description">
+                    フライングディスクは、アメリカ発祥のまだまだマイナーなスポーツ。<br>
+                    ですが、スピード感のある攻防やダイナミックなプレーは、オリンピック競技になってもおかしくないほど見応えがあります。<br>
+                </p>
+                <div class="club-item">
+                    <div class="club-image">
+                        <img src="images/shugo.jpg" alt="club-image">
+                    </div>
+                    <div class="club-text">
+                        <p>
+                            Team DualBoot<br>
+                            コンピュータ用語だが、正式な由来は不明。
+                        </p>
+                    </div>
+                </div>
+        
+                <div class="club-item reverse">
+                    <div class="club-image">
+                        <img src="images/disk.jpg" alt="club-image">
+                    </div>
+                    <div class="club-text">
+                        <p>
+                            大会の様子<br>
+                            2027年は最後の年なので、全国大会出場を目標に日々練習しています。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="club-item">
+                    <div class="club-image">
+                        <img src="images/yuki.jpg" alt="club-image">
+                    </div>
+                    <div class="club-text">
+                        <p>
+                            雪が足まで積もっても練習はします。<br>
+                            みんな雪にダイブして遊ぶ時期です。
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <h1 class="contact">CONTACT</h1>
+            <h2>Get in touch.</h2>
+            <div class="footer-links">
+                <!-- Gmail -->
+                <a href="mailto:souta0708@gmail.com">
+                    <i data-lucide="mail"></i>
+                    <span class="links">souta0708@gmail.com</span>
+                </a>
+                <a href="https://github.com/Hiroso-0708"
+                target="_blank"
+                rel="noopener noreferrer">
+                    <img src="https://cdn.simpleicons.org/github" alt="Github">
+                    <span class="links">Hiroso-0708</span>
+                </a>
+            </div>
+        </footer>
+        
+        <!-- Lucideアイコンをsvgにする -->
+        <script>lucide.createIcons();</script>
+
+    </body>
+</html>

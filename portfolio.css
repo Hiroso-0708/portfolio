@@ -321,7 +321,7 @@ html.transition-pending .lgt-curtain {
 }
 
 #hobby .nav_item {
-    margin-left: 500px;
+    margin-left: 0px;
 }
 /* グリッドの設定 */
 .photo_grid {
@@ -340,7 +340,7 @@ html.transition-pending .lgt-curtain {
     display: block;
     object-fit: cover;
     padding: 5px;
-    border-radius: 20px;;
+    border-radius: 20px;
     transition: transform .6s ease;
 }
 
@@ -461,14 +461,6 @@ html.transition-pending .lgt-curtain {
     margin-bottom: 20px;
 }
 
-#about-work.work-image img{
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16/9;
-    object-fit: cover;
-    border-radius: 5%;
-}
-
 .work-card .work-image {
     display: block;
     width: 100%;
@@ -516,33 +508,99 @@ a.repository-link:hover {
     padding-left: 30px;
 }
 
-.work-image img{
-    width: 100%;
-    height: 70%;
-    margin-bottom: 30px;
-
+/* スクリーンショット全体 */
+.screenshot-section {
+    width: 85%;
+    margin: 100px auto;
 }
-/* タブレット */
+
+/* 見出し */
+.screenshot-section > h2 {
+    margin-bottom: 40px;
+}
+
+/* 一覧 */
+.screenshot-list {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+/* 画像と説明文 */
+.screenshot-item {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* 画像 */
+.screenshot-image {
+    width: 45%;
+    flex-shrink: 0;
+}
+
+.screenshot-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* 説明 */
+.screenshot-info {
+    flex: 1;
+}
+
+.screenshot-number {
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: var(--color-main);
+}
+
+.screenshot-info h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.screenshot-info > p:last-child {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* スマートフォン */
 @media (max-width: 768px) {
-    .footer-links {
+    .screenshot-section {
+        width: 90%;
+    }
+
+    .screenshot-item {
         flex-direction: column;
+        align-items: stretch;
         gap: 15px;
     }
 
-    .club-row,
-    .club-row:nth-child(even) {
-        flex-direction: column;
-        gap: 20px;
-        margin-bottom: 50px;
+    .screenshot-image {
+        width: 100%;
     }
 
-    .club-photo,
-    .club-text {
-        width: 100%;
+    .screenshot-info h3 {
+        font-size: 19px;
     }
 }
 
-/* スマホ */
-@media (max-width: 360px) {
+/* タブレット */
+@media (max-width: 768px) {
+    .club-item,
+    .club-item.reverse {
+        flex-direction: column;
+    }
 
+    .club-image,
+    .club-text {
+        width: 100%;
+    }
+
+    .club-text {
+        font-size: 20px;
+    }
 }

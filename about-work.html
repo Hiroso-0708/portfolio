@@ -1,145 +1,231 @@
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Work</title>
-    <link rel="stylesheet" href="portfolio.css">
-    <!-- Google Fontsの読み込み -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About Work</title>
+        <link rel="stylesheet" href="portfolio.css">
+        <!-- Google Fontsの読み込み -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<div class="lgt-curtain" aria-hidden="true">
-    <div class="lgt-waiting">WAITING<span>...</span></div>
-</div>
+        <!-- Lucide読み込み -->
+        <script src="https://unpkg.com/lucide@latest"></script>
 
-<!-- Lucie読み込み -->
- <script src="https://unpkg.com/lucide@latest"></script>
-
-<!-- JavaScript読み込み -->
-<script src="transition.js" defer></script>
-<script src="theme.js" defer></script>
-
-<body>
-    <header>
-         <nav class="top_nav">
-            <div class="nav_page">
-                <a href="main.html" class="nav_item" data-transition>
-                    <span>Home</span>
-                </a>
-                <a href="works.html" class="nav_item" data-transition>
-                    <span>Back</span>
-                </a>
-            </div>
-            <button id="theme-toggle" type="button">
-                <i data-lucide="palette"></i>
-            </button>
-        </nav>        
-    </header>
-
-    <main id="about-work">
-        <section id="about">
-            <h1 class="main-title">MY PORTFOLIO</h1>
-            <h2>
-                <div class="typing">About Work</div>
-            </h2>
-            <!-- 説明文 -->
-            <div class="description">
-                <h3>Word上で完結する、未習漢字チェックツール</h3>
-                <div class="description-item">
-                    <h4>機能の説明</h4>
-                    <p>
-                        Word上の文章をドラッグして選択し、右クリックメニューから「漢字チェックに文章を取得」を選択します。<br>
-                        選択した文章は、画面右側に表示されるMikanjiCheckerのタスクパネルに読み込まれます。<br>
-                        次に、対象学年を選択して「未習漢字をマーク」ボタンを押すと、タスクパネル下部のテキストボックスに、指定した学年までに学習していない漢字がマーキングされます。<br>
-                        また、テキストボックス内の文章は自由に編集でき、編集後の文章を再度マーキングする機能や、修正した文章を元のWord文書に反映する機能も実装しました。
-                    </p>
-                    <div class="work-image">
-                        <img src="images/work1.png" alt="work-image">
-                        <img src="images/work2.png" alt="work-image">
-                        <img src="images/work3.png" alt="work-image">
-                        <img src="images/work4.png" alt="work-image">
-                        <img src="images/work5.png" alt="work-image">
-                        <img src="images/work6.png" alt="work-image">
-                    </div>
-                    
-
-                </div>
-
-                <div class="description-item">
-                    <h4>Overview | 概要</h4>
-                    <p>
-                        私が開発したツールは教員向けのWordプラグインです。<br>
-                        このプラグインは、Word上で選択した文章に含まれる漢字を、指定した学年の学習指導要領に基づいて判定し、<br>
-                        その学年までに未習得の漢字をマークするツールです。<br>
-                        このツールはまだ未完成であり、今後さらに実用化させていきたい。<br>
-                        例)学期選択を可能にする。など
-                    </p>
-                </div>
-                <div class="description-item">
-                    <h4>Concept | 制作背景</h4>
-                    <p>
-                        知り合いの教員から、生徒向けにプリントを作る際、<br>
-                        既存のツールではWord以外の画面に移動する必要があり、<br>
-                        作業が中断されるという課題を聞いたことが制作のきっかけです。<br>
-                        そこで、Word内で完結できる漢字の未習得判定・マーキングツールを開発しました。
-                    </p>
-                </div>
-                <div class="description-item">
-                    <h4>Design | デザイン</h4>
-                    <p>
-                        デザインで意識したことは、直感的に使えることです。<br>
-                        そのため、自我を出さないようにシンプルなボタンとテキストボックスで構成しました。
-                    </p>
-                </div>
-                <div class="description-item">
-                    <h4>Development | 開発</h4>
-                    <p>
-                        使用言語 : HTML/CSS/JavaScript<br>
-                        開発環境 : Visual Studio Code<br>
-                        データ形式 : Json<br>
-                        バージョン管理 : GitHub link : <a href="https://github.com/Hiroso-0708/MikanjiCheckTool" class="repository-link" target="_blank" rel="noopener noreferrer">repository</a><br>
-                        ファイル構成 :<br>
-                    </p>
-                        <div class="file-tree">
-                            MikanjiCheckTool/<br>
-                            <div class="file-tree-children">
-                                ├── .vscode/<br>
-                                ├── assets/<br>
-                                ├── dist/<br>
-                                ├── src/ //ソースコード<br> 
-                                ├── .eslintrc.json<br>
-                                ├── .gitignore<br>
-                                ├── .babel.config.json<br>
-                                ├── .manifest.xml //Wordアドインの設定ファイル<br>
-                                ├── .package-lock.json<br>
-                                ├── .package.json<br>
-                                └── .webpack.config.js
-                            </div>
-                        </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <h1 class="contact">CONTACT</h1>
-        <h2>Get in touch.</h2>
-        <div class="footer-links">
-            <!-- Gmail -->
-            <a href="mailto:souta0708@gmail.com">
-                <i data-lucide="mail"></i>
-                <span class="links">souta0708@gmail.com</span>
-            </a>
-            <a href="https://github.com/Hiroso-0708"
-               target="_blank"
-               rel="noopener noreferrer">
-                <img src="https://cdn.simpleicons.org/github" alt="Github">
-                <span class="links">Hiroso-0708</span>
-            </a>
+        <!-- JavaScript読み込み -->
+        <script src="transition.js" defer></script>
+        <script src="theme.js" defer></script>
+    </head>
+    <body>
+        <div class="lgt-curtain" aria-hidden="true">
+            <div class="lgt-waiting">WAITING<span>...</span></div>
         </div>
-    </footer>
-    
-    <!-- Lucideアイコンをsvgにする -->
-    <script>lucide.createIcons();</script>
-</body>
+
+        <header>
+            <nav class="top_nav">
+                <div class="nav_page">
+                    <a href="index.html" class="nav_item" data-transition>
+                        <span>Home</span>
+                    </a>
+                    <a href="works.html" class="nav_item" data-transition>
+                        <span>Back</span>
+                    </a>
+                </div>
+                <button id="theme-toggle" type="button">
+                    <i data-lucide="palette"></i>
+                </button>
+            </nav>        
+        </header>
+
+        <main id="about-work">
+            <section id="about">
+                <h1 class="main-title">MY PORTFOLIO</h1>
+                <h2>
+                    <div class="typing">About Work</div>
+                </h2>
+                <!-- 説明文 -->
+                <div class="description">
+                    <h3>Word上で完結する、未習漢字チェックツール</h3>
+                    <div class="description-item">
+                        <h4>機能の説明</h4>
+                        <p>
+                            Word上の文章をドラッグして選択し、右クリックメニューから「漢字チェックに文章を取得」を選択します。<br>
+                            選択した文章は、画面右側に表示されるMikanjiCheckerのタスクパネルに読み込まれます。<br>
+                            次に、対象学年を選択して「未習漢字をマーク」ボタンを押すと、タスクパネル下部のテキストボックスに、指定した学年までに学習していない漢字がマーキングされます。<br>
+                            また、テキストボックス内の文章は自由に編集でき、編集後の文章を再度マーキングする機能や、修正した文章を元のWord文書に反映する機能も実装しました。
+                        </p>
+                        
+                        <section class="screenshot-section">
+                        <h2>SCREENSHOTS</h2>
+
+                        <div class="screenshot-list">
+
+                            <article class="screenshot-item">
+                                <div class="screenshot-info">
+                                    <p class="screenshot-number">01 / INPUT</p>
+                                    <h3>文章の読み込み</h3>
+                                    <p>
+                                        Word上で選択した文章をアドインに読み込み、
+                                        判定対象として表示します。
+                                    </p>
+                                </div>
+                                <div class="screenshot-image">
+                                    <img src="images/work1.png"
+                                        alt="Word上で文章を選択し、アドインに読み込んだ画面">
+                                </div>
+                            </article>
+
+                            <article class="screenshot-item">
+                                <div class="screenshot-info">
+                                    <p class="screenshot-number">02 / SETTING</p>
+                                    <h3>対象学年の選択</h3>
+                                    <p>
+                                        対象学年を指定し、学習指導要領に基づいて
+                                        未習得の漢字を判定します。
+                                    </p>
+                                </div>
+                                <div class="screenshot-image">
+                                    <img src="images/work2.png"
+                                        alt="対象学年を選択する画面">
+                                </div>
+                            </article>
+
+                            <article class="screenshot-item">
+                                <div class="screenshot-info">
+                                    <p class="screenshot-number">03 / CHECK</p>
+                                    <h3>未習漢字のマーキング</h3>
+                                    <p>
+                                        指定した学年までに学習しない漢字を視覚的にマークします。
+                                    </p>
+                                </div>
+                                <div class="screenshot-image">
+                                    <img src="images/work3.png"
+                                        alt="未習漢字がマークされた画面">
+                                </div>
+                            </article>
+
+                            <article class="screenshot-item">
+                                <div class="screenshot-info">
+                                    <p class="screenshot-number">04 / UPDATE</p>
+                                    <h3>修正</h3>
+                                    <p>
+                                        マークされた文章を修正できます。
+                                    </p>
+                                </div>
+                                <div class="screenshot-image">
+                                    <img src="images/work4.png"
+                                        alt="修正した文章をWordに反映する画面">
+                                </div>
+                            </article>
+
+                            <article class="screenshot-item">
+                                <div class="screenshot-info">
+                                    <p class="screenshot-number">05 / UPDATE</p>
+                                    <h3>再判定</h3>
+                                    <p>
+                                        修正した文章を再マークすることができます。
+                                    </p>
+                                </div>
+                                <div class="screenshot-image">
+                                    <img src="images/work5.png"
+                                        alt="修正した文章をWordに反映する画面">
+                                </div>
+                            </article>
+
+                            <article class="screenshot-item">
+                                <div class="screenshot-info">
+                                    <p class="screenshot-number">06 / UPDATE</p>
+                                    <h3>反映</h3>
+                                    <p>
+                                        修正した文章をWord本文に反映できます。
+                                    </p>
+                                </div>
+                                <div class="screenshot-image">
+                                    <img src="images/work6.png"
+                                        alt="修正した文章をWordに反映する画面">
+                                </div>
+                            </article>
+
+                        </div>
+                    </section>
+                    </div>
+
+                    <div class="description-item">
+                        <h4>Overview | 概要</h4>
+                        <p>
+                            私が開発したツールは教員向けのWordプラグインです。<br>
+                            このプラグインは、Word上で選択した文章に含まれる漢字を、指定した学年の学習指導要領に基づいて判定し、<br>
+                            その学年までに未習得の漢字をマークするツールです。<br>
+                            このツールはまだ未完成であり、今後さらに実用化させていきたい。<br>
+                            例)学期選択を可能にする。など
+                        </p>
+                    </div>
+                    <div class="description-item">
+                        <h4>Concept | 制作背景</h4>
+                        <p>
+                            知り合いの教員から、生徒向けにプリントを作る際、<br>
+                            既存のツールではWord以外の画面に移動する必要があり、<br>
+                            作業が中断されるという課題を聞いたことが制作のきっかけです。<br>
+                            そこで、Word内で完結できる漢字の未習得判定・マーキングツールを開発しました。
+                        </p>
+                    </div>
+                    <div class="description-item">
+                        <h4>Design | デザイン</h4>
+                        <p>
+                            デザインで意識したことは、直感的に使えることです。<br>
+                            そのため、自我を出さないようにシンプルなボタンとテキストボックスで構成しました。
+                        </p>
+                    </div>
+                    <div class="description-item">
+                        <h4>Development | 開発</h4>
+                        <p>
+                            使用言語 : HTML/CSS/JavaScript<br>
+                            開発環境 : Visual Studio Code<br>
+                            データ形式 : Json<br>
+                            バージョン管理 : GitHub link : <a href="https://github.com/Hiroso-0708/MikanjiCheckTool" class="repository-link" target="_blank" rel="noopener noreferrer">repository</a><br>
+                            ファイル構成 :<br>
+                        </p>
+                            <div class="file-tree">
+                                MikanjiCheckTool/<br>
+                                <div class="file-tree-children">
+                                    ├── .vscode/<br>
+                                    ├── assets/<br>
+                                    ├── dist/<br>
+                                    ├── src/ //ソースコード<br> 
+                                    ├── .eslintrc.json<br>
+                                    ├── .gitignore<br>
+                                    ├── .babel.config.json<br>
+                                    ├── .manifest.xml //Wordアドインの設定ファイル<br>
+                                    ├── .package-lock.json<br>
+                                    ├── .package.json<br>
+                                    └── .webpack.config.js
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <h1 class="contact">CONTACT</h1>
+            <h2>Get in touch.</h2>
+            <div class="footer-links">
+                <!-- Gmail -->
+                <a href="mailto:souta0708@gmail.com">
+                    <i data-lucide="mail"></i>
+                    <span class="links">souta0708@gmail.com</span>
+                </a>
+                <a href="https://github.com/Hiroso-0708"
+                target="_blank"
+                rel="noopener noreferrer">
+                    <img src="https://cdn.simpleicons.org/github" alt="Github">
+                    <span class="links">Hiroso-0708</span>
+                </a>
+            </div>
+        </footer>
+        
+        <!-- Lucideアイコンをsvgにする -->
+        <script>lucide.createIcons();</script>
+    </body>
+</html>

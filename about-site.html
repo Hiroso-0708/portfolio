@@ -1,120 +1,124 @@
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Site</title>
-    <link rel="stylesheet" href="portfolio.css">
-    <!-- Google Fontsの読み込み -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About Site</title>
+        <link rel="stylesheet" href="portfolio.css">
+        <!-- Google Fontsの読み込み -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<div class="lgt-curtain" aria-hidden="true">
-    <div class="lgt-waiting">WAITING<span>...</span></div>
-</div>
+        <!-- Lucide読み込み -->
+        <script src="https://unpkg.com/lucide@latest"></script>
 
-<!-- Lucie読み込み -->
- <script src="https://unpkg.com/lucide@latest"></script>
+        <!-- JavaScript読み込み -->
+        <script src="transition.js" defer></script>
+        <script src="theme.js" defer></script>
+    </head>
 
-<!-- JavaScript読み込み -->
-<script src="transition.js" defer></script>
-<script src="theme.js" defer></script>
-
-<body>
-    <header>
-         <nav class="top_nav">
-            <div class="nav_page">
-                <a href="main.html" class="nav_item" data-transition>
-                    <span>Home</span>
-                </a>
-                <a href="works.html" class="nav_item" data-transition>
-                    <span>Back</span>
-                </a>
-            </div>
-            <button id="theme-toggle" type="button">
-                <i data-lucide="palette"></i>
-            </button>
-        </nav>        
-    </header>
-
-    <main id="about-site">
-        <section id="about">
-            <h1 class="main-title">MY PORTFOLIO</h1>
-            <h2>
-                <div class="typing">About This Site</div>
-            </h2>
-            <!-- 説明文 -->
-            <div class="description">
-                <div class="description-item">
-                    <h3>Overview | 概要</h3>
-                    <p>
-                        このサイトは私についてより知っていただくためのシンプルなサイトです。<br>
-                        主に、趣味、制作物、写真の記録を紹介しています。<br>
-                        また、サイトのテーマカラーを変更することができます。
-                    </p>
-                </div>
-                <div class="description-item">
-                    <h3>Concept | 制作背景</h3>
-                    <p>
-                        このサイトは、私のポートフォリオとして制作しました。<br>
-                        また、webサイト制作の学習の一環として、作成してみました。
-                    </p>
-                </div>
-                <div class="description-item">
-                    <h3>Design | デザイン</h3>
-                    <p>
-                        デザインで意識したことは、見やすさとシンプルさ。<br>
-                        そのため、フォントや色のコントラストに注意し、<br>
-                        余白を多く取ることで、情報が詰まりすぎないようにしました。<br>
-                        また、テーマカラーの変更やアニメーションで、<br>
-                        シンプルなデザインの中に遊び心を感じられるようにしました。
-                    </p>
-                </div>
-                <div class="description-item">
-                    <h3>Development | 開発</h3>
-                    <p>
-                        使用言語 : HTML, CSS, JavaScript<br>
-                        開発環境 : Visual Studio Code<br>
-                        バージョン管理 : GitHub link : <a href="https://github.com/Hiroso-0708/portfolio" class="repository-link" target="_blank" rel="noopener noreferrer">repository</a><br>
-                        ファイル構成 :<br>
-                    </p>
-                        <div class="file-tree">
-                            portfolio/<br>
-                            <div class="file-tree-children">
-                                ├── main.html //Homeページ<br>
-                                ├── hobby.html //趣味ページ<br>
-                                ├── photo.html //写真ページ<br>
-                                ├── works.html //制作作品ページ<br>
-                                ├── about-site.html //このサイトについてページ<br>
-                                ├── portfolio.css //CSSファイル<br>
-                                ├── theme.js //テーマ変更用JavaScriptファイル<br>
-                                ├── transition.js //遷移効果用JavaScriptファイル<br>
-                                └── images/ //画像ファイル
-                            </div>
-                        </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <h1 class="contact">CONTACT</h1>
-        <h2>Get in touch.</h2>
-        <div class="footer-links">
-            <!-- Gmail -->
-            <a href="mailto:souta0708@gmail.com">
-                <i data-lucide="mail"></i>
-                <span class="links">souta0708@gmail.com</span>
-            </a>
-            <a href="https://github.com/Hiroso-0708"
-               target="_blank"
-               rel="noopener noreferrer">
-                <img src="https://cdn.simpleicons.org/github" alt="Github">
-                <span class="links">Hiroso-0708</span>
-            </a>
+    <body>
+        <div class="lgt-curtain" aria-hidden="true">
+            <div class="lgt-waiting">WAITING<span>...</span></div>
         </div>
-    </footer>
-    
-    <!-- Lucideアイコンをsvgにする -->
-    <script>lucide.createIcons();</script>
-</body>
+
+        <header>
+            <nav class="top_nav">
+                <div class="nav_page">
+                    <a href="index.html" class="nav_item" data-transition>
+                        <span>Home</span>
+                    </a>
+                    <a href="works.html" class="nav_item" data-transition>
+                        <span>Back</span>
+                    </a>
+                </div>
+                <button id="theme-toggle" type="button">
+                    <i data-lucide="palette"></i>
+                </button>
+            </nav>        
+        </header>
+
+        <main id="about-site">
+            <section id="about">
+                <h1 class="main-title">MY PORTFOLIO</h1>
+                <h2>
+                    <div class="typing">About This Site</div>
+                </h2>
+                <!-- 説明文 -->
+                <div class="description">
+                    <div class="description-item">
+                        <h3>Overview | 概要</h3>
+                        <p>
+                            このサイトは私についてより知っていただくためのシンプルなサイトです。<br>
+                            主に、趣味、制作物、写真の記録を紹介しています。<br>
+                            また、サイトのテーマカラーを変更することができます。
+                        </p>
+                    </div>
+                    <div class="description-item">
+                        <h3>Concept | 制作背景</h3>
+                        <p>
+                            このサイトは、私のポートフォリオとして制作しました。<br>
+                            また、webサイト制作の学習の一環として、作成してみました。
+                        </p>
+                    </div>
+                    <div class="description-item">
+                        <h3>Design | デザイン</h3>
+                        <p>
+                            デザインで意識したことは、見やすさとシンプルさ。<br>
+                            そのため、フォントや色のコントラストに注意し、<br>
+                            余白を多く取ることで、情報が詰まりすぎないようにしました。<br>
+                            また、テーマカラーの変更やアニメーションで、<br>
+                            シンプルなデザインの中に遊び心を感じられるようにしました。
+                        </p>
+                    </div>
+                    <div class="description-item">
+                        <h3>Development | 開発</h3>
+                        <p>
+                            使用言語 : HTML, CSS, JavaScript<br>
+                            開発環境 : Visual Studio Code<br>
+                            ホスティング : GitHub Pages<br>
+                            バージョン管理 : GitHub link : <a href="https://github.com/Hiroso-0708/portfolio" class="repository-link" target="_blank" rel="noopener noreferrer">repository</a><br>
+                            ファイル構成 :<br>
+                        </p>
+                            <div class="file-tree">
+                                portfolio/<br>
+                                <div class="file-tree-children">
+                                    ├── index.html //Homeページ<br>
+                                    ├── hobby.html //趣味ページ<br>
+                                    ├── photo.html //写真ページ<br>
+                                    ├── works.html //制作作品ページ<br>
+                                    ├── about-site.html //このサイトについてページ<br>
+                                    ├── portfolio.css //CSSファイル<br>
+                                    ├── theme.js //テーマ変更用JavaScriptファイル<br>
+                                    ├── transition.js //遷移効果用JavaScriptファイル<br>
+                                    └── images/ //画像ファイル
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <h1 class="contact">CONTACT</h1>
+            <h2>Get in touch.</h2>
+            <div class="footer-links">
+                <!-- Gmail -->
+                <a href="mailto:souta0708@gmail.com">
+                    <i data-lucide="mail"></i>
+                    <span class="links">souta0708@gmail.com</span>
+                </a>
+                <a href="https://github.com/Hiroso-0708"
+                target="_blank"
+                rel="noopener noreferrer">
+                    <img src="https://cdn.simpleicons.org/github" alt="Github">
+                    <span class="links">Hiroso-0708</span>
+                </a>
+            </div>
+        </footer>
+        
+        <!-- Lucideアイコンをsvgにする -->
+        <script>lucide.createIcons();</script>
+    </body>
+</html>
